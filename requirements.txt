@@ -1,6 +1,6 @@
 assertpy==1.1
 beautifulsoup4==4.13.3
-certifi==2025.1.31
+certifi==2026.10.18
 charset-normalizer==3.4.1
 data-quality-kit==0.8.0
 essentialkit==0.2.0
